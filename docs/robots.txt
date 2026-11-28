@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://ksadirectory.github.io/ansha-installation-ghrf-tbryd-hafar-albatin/sitemap.xml
